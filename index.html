@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jewelry Shop | Home</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<!-- Security -->
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="X-Frame-Options" content="DENY">
+<meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+<meta <meta http-equiv="Content-Security-Policy"
+content="
+default-src 'self';
+img-src 'self' https: data:;
+style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net;
+script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net;
+font-src 'self' https://cdn.jsdelivr.net;
+connect-src 'self';
+object-src 'none';
+frame-ancestors 'none';
+base-uri 'self';
+form-action 'self';
+upgrade-insecure-requests;">http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()">
+
+</head>
+
+<body class="bg-light">
+<script>
+// Disable Right Click
+document.addEventListener("contextmenu", function(e) {
+    e.preventDefault();
+});
+
+// Disable Keyboard Shortcuts
+document.addEventListener("keydown", function(e) {
+
+    // F12
+    if (e.key === "F12") {
+        e.preventDefault();
+    }
+
+    // Ctrl+Shift+I
+    if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === "i") {
+        e.preventDefault();
+    }
+
+    // Ctrl+Shift+J
+    if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === "j") {
+        e.preventDefault();
+    }
+
+    // Ctrl+Shift+C
+    if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === "c") {
+        e.preventDefault();
+    }
+
+    // Ctrl+U
+    if (e.ctrlKey && e.key.toLowerCase() === "u") {
+        e.preventDefault();
+    }
+
+    // Ctrl+S
+    if (e.ctrlKey && e.key.toLowerCase() === "s") {
+        e.preventDefault();
+    }
+
+});
+</script>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+            💎 Royal Jewelry Collection
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">
+                        Home
+                    </a>
+                </li>
+                 <li class="nav-item">
+                    <a class="nav-link active" href="about.html">
+                        About
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="shop.html">
+                        Shop
+                    </a>
+                </li>
+              
+
+                 <li class="nav-item">
+                    <a class="nav-link active" href="contact.html">
+                        Contact
+                    </a>
+                </li>
+
+</li>
+
+
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+
+<!-- Hero -->
+<div class="container-fluid p-0">
+
+<div class="position-relative">
+
+<img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1600&q=80"
+class="img-fluid w-100"
+style="height:650px;object-fit:cover;">
+
+<div class="position-absolute top-50 start-50 translate-middle text-center text-white">
+
+<h1 class="display-3 fw-bold">
+Royal Jewelry Collection
+</h1>
+
+<p class="lead">
+Discover timeless beauty with premium rings, necklaces, earrings and bracelets.
+</p>
+
+<a href="shop.html" class="btn btn-warning btn-lg mt-3">
+Shop Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Categories -->
+<div class="container py-5">
+
+<h2 class="text-center fw-bold mb-5">
+Shop By Category
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=600&q=80"
+class="card-img-top" height="250">
+
+<div class="card-body text-center">
+
+<h5>Rings</h5>
+
+<a href="shop.html" class="btn btn-dark w-100">
+View
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card shadow">
+
+<img src="https://kinclimg5.bluestone.com/f_webp,c_scale,w_1024,b_rgb:f0f0f0/giproduct/BITD1034N18_YAA22XXXXXXXXXXXX_ABCD00-PICS-00003-1024-102448.png"
+class="card-img-top" height="250">
+
+<div class="card-body text-center">
+
+<h5>Necklaces</h5>
+
+<a href="shop.html" class="btn btn-dark w-100">
+View
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1622398925373-3f91b1e275f5?auto=format&fit=crop&w=600&q=80"
+class="card-img-top" height="250">
+
+<div class="card-body text-center">
+
+<h5>Earrings</h5>
+
+<a href="shop.html" class="btn btn-dark w-100">
+View
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card shadow">
+
+<img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=600&q=80"
+class="card-img-top" height="250">
+
+<div class="card-body text-center">
+
+<h5>Bracelets</h5>
+
+<a href="shop.html" class="btn btn-dark w-100">
+View
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Featured Products -->
+<div class="container pb-5">
+
+<h2 class="text-center fw-bold mb-5">
+Featured Products
+</h2>
+
+<div class="row g-4">
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<img src="https://images.unsplash.com/photo-1629224316810-9d8805b95e76?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+class="card-img-top"
+height="300">
+
+<div class="card-body text-center">
+
+<h4>Diamond Earring</h4>
+
+<h5 class="text-danger">₹5,999</h5>
+
+<a href="shop.html" class="btn btn-outline-dark">
+View 
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<img src="https://kinclimg1.bluestone.com/f_webp,c_scale,w_1024,b_rgb:f0f0f0/giproduct/BICN0957V04_YAA22XXXXXXXXXXXX_ABCD00-PICS-00000-1024-95991.png"
+class="card-img-top"
+height="300">
+
+<div class="card-body text-center">
+
+<h4>Bracelet</h4>
+
+<h5 class="text-danger">₹8,999</h5>
+
+<a href="shop.html" class="btn btn-outline-dark">
+View 
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="card shadow h-100">
+
+<img src="https://kinclimg3.bluestone.com/f_webp,c_scale,w_1024,b_rgb:f0f0f0/giproduct/BICM0339R06_YAA18DIG6XXXXXXXX_ABCD00-PICS-00001-1024-68695.png"
+class="card-img-top"
+height="300">
+
+<div class="card-body text-center">
+
+<h4>Wedding Ring</h4>
+
+<h5 class="text-danger">₹3,499</h5>
+
+<a href="shop.html" class="btn btn-outline-dark">
+View 
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Why Choose Us -->
+<div class="container-fluid bg-dark text-white py-5">
+
+<div class="container">
+
+<div class="row text-center">
+
+<div class="col-md-4">
+
+<i class="bi bi-gem display-3"></i>
+
+<h4 class="mt-3">
+Premium Quality
+</h4>
+
+<p>
+Certified and elegant jewelry.
+</p>
+
+</div>
+
+<div class="col-md-4">
+
+<i class="bi bi-truck display-3"></i>
+
+<h4 class="mt-3">
+Free Delivery
+</h4>
+
+<p>
+Fast shipping across India.
+</p>
+
+</div>
+
+<div class="col-md-4">
+
+<i class="bi bi-shield-check display-3"></i>
+
+<h4 class="mt-3">
+Secure Payment
+</h4>
+
+<p>
+100% Safe Payment Methods.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Footer -->
+<footer class="bg-black text-white text-center p-4">
+
+<h5>
+Royal Jewelry Collection
+</h5>
+
+<p class="mb-1">
+Premium Gold • Diamond • Silver Collections
+</p>
+
+<p class="mb-0">
+© 2026 Royal Jewelry Collection. All Rights Reserved.
+</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+document.getElementById("cart-count").innerHTML = cart.length;
+</script>
+
+</body>
+</html>

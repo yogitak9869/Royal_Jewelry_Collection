@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Order Booking | Jwalari</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+<!-- Navbar -->
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="index.html">
+            💎 Royal Jewelry Shop
+        </a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link active" href="index.html">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="about.html">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="shop.html">Shop</a>
+</li>
+
+
+<li class="nav-item">
+<a class="nav-link active" href="contact.html">Contact</a>
+</li>
+
+<li class="nav-item ms-lg-2">
+<a href="logout.html active" class="btn btn-warning">
+Logout
+</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+</nav>
+
+<!-- Page -->
+
+<div class="container py-5">
+
+<div class="text-center mb-5">
+<h2 class="fw-bold">Order Booking</h2>
+<p class="text-secondary">
+Complete your order details below.
+</p>
+</div>
+
+<div class="row g-4">
+
+<!-- Customer Details -->
+
+<div class="col-lg-8">
+
+<div class="card border-0 shadow-lg">
+
+<div class="card-body p-4">
+
+<h4 class="fw-bold mb-4">
+<i class="bi bi-person-circle text-warning"></i>
+Customer Details
+</h4>
+
+<div class="row">
+
+<div class="col-md-6 mb-3">
+<label class="form-label fw-semibold">Full Name</label>
+<input type="text" class="form-control" placeholder="Enter Full Name">
+</div>
+
+<div class="col-md-6 mb-3">
+<label class="form-label fw-semibold">Mobile Number</label>
+<input type="tel" class="form-control" placeholder="9876543210">
+</div>
+
+<div class="col-md-6 mb-3">
+<label class="form-label fw-semibold">Email</label>
+<input type="email" class="form-control" placeholder="abc@gmail.com">
+</div>
+
+<div class="col-md-6 mb-3">
+<label class="form-label fw-semibold">Pincode</label>
+<input type="number" class="form-control">
+</div>
+
+<div class="col-12 mb-3">
+<label class="form-label fw-semibold">Delivery Address</label>
+<textarea class="form-control" rows="4"></textarea>
+</div>
+
+<div class="col-md-6 mb-3">
+<label class="form-label fw-semibold">City</label>
+<input type="text" class="form-control">
+</div>
+
+<div class="col-md-6 mb-3">
+<label class="form-label fw-semibold">State</label>
+<input type="text" class="form-control">
+</div>
+
+</div>
+
+<hr>
+
+<h4 class="fw-bold mb-3">
+<i class="bi bi-credit-card text-warning"></i>
+Payment Method
+</h4>
+
+<div class="form-check mb-2">
+<input class="form-check-input" type="radio" name="payment" checked>
+<label class="form-check-label">Cash On Delivery</label>
+</div>
+
+<div class="form-check mb-2">
+<input class="form-check-input" type="radio" name="payment">
+<label class="form-check-label">UPI</label>
+</div>
+
+<div class="form-check mb-2">
+<input class="form-check-input" type="radio" name="payment">
+<label class="form-check-label">Debit Card</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="payment">
+<label class="form-check-label">Credit Card</label>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Order Summary -->
+
+<div class="col-lg-4">
+
+<div class="card border-0 shadow-lg sticky-top">
+
+<div class="card-header bg-warning text-dark text-center fw-bold">
+Order Summary
+</div>
+
+<div class="card-body">
+
+<img id="productImage"
+src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=700"
+class="img-fluid rounded mb-3">
+
+<h5 id="productName" class="fw-bold">
+Gold Necklace
+</h5>
+
+<p id="productCategory" class="text-secondary">
+Necklace
+</p>
+
+<h3 id="productPrice" class="text-success fw-bold">
+₹25000
+</h3>
+
+<hr>
+
+<div class="d-flex justify-content-between">
+<span>Quantity</span>
+<strong>1</strong>
+</div>
+
+<div class="d-flex justify-content-between">
+<span>Delivery</span>
+<span class="text-success">FREE</span>
+</div>
+
+<div class="d-flex justify-content-between">
+<span>GST</span>
+<span>₹500</span>
+</div>
+
+<hr>
+
+<div class="d-flex justify-content-between">
+
+<h5>Total</h5>
+
+<h5 id="totalPrice" class="text-success">
+₹25500
+</h5>
+
+</div>
+
+<a href="order-success.html" class="text-decoration-none">
+    <button class="btn btn-warning w-100 mt-4 py-2 fw-bold">
+        <i class="bi bi-bag-check-fill"></i>
+        Place Order
+    </button>
+</a>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+let product = JSON.parse(localStorage.getItem("selectedProduct"));
+
+if(product){
+
+document.getElementById("productName").innerHTML = product.name;
+
+document.getElementById("productCategory").innerHTML = product.category;
+
+document.getElementById("productPrice").innerHTML = "₹" + product.price;
+
+document.getElementById("productImage").src = product.image;
+
+document.getElementById("totalPrice").innerHTML = "₹" + (product.price + 500);
+
+}
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
